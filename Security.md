@@ -41,7 +41,7 @@ Security.TypeOf(Vector3.New(), "Vector3") -- true
     if not Security.TypeOf(ID, "int")
     or not Security.TypeOf(Name, "string")
     or not Security.TypeOf(Position, "Vector3") then
-        warn("Player " .. Player.Id .. " sent invalid data")
+        warn("Player " .. Player.UserID .. " sent invalid data")
         return
     end
     -- safe to use from here
