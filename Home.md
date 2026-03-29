@@ -1,5 +1,5 @@
 # NetworkModule
-**Version:** V1 | **Author:** GplateGam
+**Version:** V1.1 | **Author:** GplateGam
 
 A clean networking module for Polytoria that handles serialization, security, and type checking on top of the raw `NetMessage` API.
 
